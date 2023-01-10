@@ -21,7 +21,7 @@ Para eso tendrás que crear un fichero con la extensión `js` y un componente de
 
 🤫 Y me callo, porque ya lo he desvelado todo ;)
 
-### **Extra **🚀
+### **Extra 🚀**
 
 
 Si tienes tiempo implementa una página en la ruta `/about-extra` usando la carpeta `app`.  
