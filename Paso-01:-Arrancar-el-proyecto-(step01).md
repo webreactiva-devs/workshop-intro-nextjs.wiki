@@ -26,6 +26,8 @@ Para eso tendrás que crear un fichero con la extensión `js` y un componente de
 
 Si tienes tiempo implementa una página en la ruta `/about-extra` usando la carpeta `app`.  
 
+El contenido puede ser exactamente el mismo del párrafo anterior.
+
 🔴 Esto es solo para Next.js versión 13 con soporte para la carpeta a`pp
 
 ## 🔍 Pistas para resolverlo
