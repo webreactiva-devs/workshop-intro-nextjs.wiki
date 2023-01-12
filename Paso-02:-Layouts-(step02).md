@@ -10,7 +10,7 @@ En este paso nos quedaremos en el paradigma de la carpeta `pages`.
 
 Usaremos [MVP.css](https://andybrewer.github.io/mvp/) para no complicarnos la vida con el CSS en este taller. No es el propósito y creo que te gustará por su sencillez.
 
-👉 [Copia el contenido de este fichero](https://raw.githubusercontent.com/andybrewer/mvp/master/mvp.css) en `/styles/global.css` de tu proyecto, reemplazando todo lo que había previamente.
+👉 [Copia el contenido de este fichero](https://raw.githubusercontent.com/andybrewer/mvp/master/mvp.css) en `/styles/globals.css` de tu proyecto, reemplazando todo lo que había previamente.
 
 👉 Ahora abre `/pages/index.js` y cambia el contenido del fichero por este otro:
 
