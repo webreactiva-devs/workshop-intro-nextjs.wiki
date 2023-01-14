@@ -53,3 +53,7 @@ Next.js 13 con pinceladas experimentales, pero daremos prioridad al paradigma de
 
 
 No :|
+
+## Continúa
+
+👉 Vete al [Paso 01](https://github.com/webreactiva-devs/workshop-intro-nextjs/wiki/Paso-01:-Arrancar-el-proyecto-(step01))
