@@ -1,10 +1,23 @@
 Si has seguido los pasos de instalación de la "Home" de este taller ya tienes el proyecto funcionando.
 
+Te los recuerdo
+
+````
+npx create-next-app@latest
+# Te va a preguntar por el nombre de proyecto
+# TypeScript: No :|
+# EsLint: No (siempre podemos añadirlo después)
+
+cd nombre-del-proyecto
+
+npm run dev
+````
+
 Algunas carpetas y ficheros que verás son:
 
 
 - `pages`: Donde ocurre la magia de Next.js. Incluye un `index.js` que de momento no vamos a borrar.
-- `app`: Veremos que esta carpeta tendrá la magia de **Next.js versión 13** (probablemente no la tengas creada)
+- `app`: Esta carpeta todavía no está creada. Veremos que esta carpeta tendrá la magia de **Next.js versión 13**
 - `public`: Donde están los ficheros que van directamente sin procesar a tu web final
 - `styles`: Estilos CSS, otra cosa sería muy sorprendente
 - `next.config.js`: Configuraciones expecíficas de Next
