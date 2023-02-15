@@ -21,7 +21,7 @@ Por cierto, en la documentación no aparecen como “dynamic routes” si no com
 
 Te dejo aquí el componente que muestra la ficha de producto en la página dinámica dentro de `pages`.
 
-`<details><summary>Ver código</summary>`
+<details><summary>Ver código</summary>
 
 ```js
 function ProductDetailStaticIndex({ product }) {
@@ -55,7 +55,7 @@ function ProductDetailStaticIndex({ product }) {
 }
 ```
 
-`<details>`
+</details>
 
 ### 1. Crea la ruta dinámica en `pages`
 
