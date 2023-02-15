@@ -4,7 +4,9 @@ Después del paso más difícil, viene el más fácil.
 
 Vamos a ejecutar un pequeño cambio para que la renderización de la web se haga en el Servidor en el momento en el que se realice la petición.
 
-🔎 Todo esto lo verás escrito en muchos sitios como SSR o Server Side Rendering y es el paradigma más habitual en la web hasta hace unos años. El que utilizan los CMS o los lenguajes de servidor como PHP o Node.js.
+🔎 Todo esto lo verás escrito en muchos sitios como SSR o Server Side Rendering y es el paradigma más habitual en la web hasta hace unos años. El que utilizan los CMS o los lenguajes de servidor como PHP o Node.js aunque tiene una diferencia fundamental: Next.js se apropia del control de lo generado en el cliente a través del JavaScript que lanza para hidratar el HTML que estás viendo.
+
+👉 Te cuento este proceso de renderizado en detalle aquí: http://premium.danielprimo.io/podcast/premium/spa-mpa-ssg-ssr-isr-islands
 
 ## 💦 Para que lo resuelvas tú
 
