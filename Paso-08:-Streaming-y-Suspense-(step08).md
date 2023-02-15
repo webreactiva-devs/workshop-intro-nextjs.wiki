@@ -52,7 +52,6 @@ const sleep = async (milliseconds) => {
 
 Puedes verla en la rama `step08`.
 
-¡Crack! ¡Has terminado el taller!
+⚡️ Pasa al Paso 09.
 
-![](https://media.tenor.com/rdJjx5rWZvcAAAAM/auction-hunter-allen-haff.gif)
 
