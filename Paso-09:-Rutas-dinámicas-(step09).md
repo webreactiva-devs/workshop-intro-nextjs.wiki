@@ -85,6 +85,7 @@ En el listado de `products/static` y `products-extra/static` añade enlaces a la
 ## 🔍 Pistas para resolverlo
 
 - [Dynamic Routes en carpeta pages](https://nextjs.org/docs/routing/dynamic-routes)
+- [getStaticPaths y fallback](https://nextjs.org/docs/api-reference/data-fetching/get-static-paths#fallback-false)
 - [Dynamic Segments en carpeta app](https://beta.nextjs.org/docs/routing/defining-routes#dynamic-segments)
 
 
