@@ -1,7 +1,9 @@
 Hasta ahora hemos sacado un pequeño provecho a la conversión de ficheros y carpetas a rutas de la web de Next.js.
 
 — ¿Cómo que “pequeño”?
+
 — Claro, nos falta “lo mejor”
+
 — Eso lo decía mi abuela con lo de rebañar la cazuela…
 
 ### Rutas dinámicas
